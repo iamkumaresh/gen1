@@ -30,7 +30,7 @@ if st.button("GENERATE ANSWER"):
     else:
         try:
             response = client.models.generate_content(
-                model="gemini-2.5-flash",
+                model="gemini-3.6-flash",
                 contents=prompt
             )
             st.subheader("AI BOT RESPONSE")
